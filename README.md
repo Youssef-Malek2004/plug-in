@@ -23,10 +23,10 @@ Author each skill once in `skills/<name>/SKILL.md` (the open [`agentskills.io`](
 
 ```bash
 # Universal install (Claude Code, Cursor, Codex, T3 Code harnesses)
-npx skills add <your-github-user>/plug-in -g
+npx skills add Youssef-Malek2004/plug-in -g
 ```
 
-- **Claude Code:** `/plugin marketplace add <your-github-user>/plug-in` then `/plugin install plug-in`
+- **Claude Code:** `/plugin marketplace add Youssef-Malek2004/plug-in` then `/plugin install plug-in`
 - **Cursor:** Load via `.cursor-plugin/marketplace.json` or `npx skills` into `~/.cursor/skills`
 
 ## Skills Included (21)
