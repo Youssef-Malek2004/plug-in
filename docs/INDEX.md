@@ -22,6 +22,7 @@ Central map of all active writeups, architectural decisions, and compounding sol
 - [Agent Verification & Self-Evolving Skill Evals](writeups/agent-verification-and-evals.md) — Tiered deterministic + calibrated-judge verification, A/B skill evals, and fluff-trimming ablations.
 - [Agentic Review Flow & Post-Implementation Test Proposal](writeups/agentic-review-and-flow.md) — Independent behavior/nuance, UX/ROI, and test-proposer reviewers + external webhook integration testing.
 - [Work Plane & Multi-Thread Delegation](writeups/work-plane-and-delegation.md) — Feature breakdown, Plane / Beads / Task Master trade-offs, and Main Thread → isolated worktree worker orchestration.
+- [Agent Routing Framework](writeups/agent-routing-framework.md) — 3-role model routing (Decider → Executor → Verifier) matching reasoning depth to each stage.
 - [Frontier Research Methodology](writeups/frontier-research-methodology.md) — Primary-source SOTA triage, immutable eval harnesses, and `autoresearch`-style git-backed ablation loops.
 
 ## Decisions (ADRs)

@@ -10,6 +10,11 @@ This project follows [Semantic Versioning 2.0.0](https://semver.org/) (`MAJOR.MI
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-20
+
+### Added
+- **`agent-routing` skill** (`skills/agent-routing/`) and linked writeup (`docs/writeups/agent-routing-framework.md`): 3-role model-routed framework separating **Decider/Thinker** (`Neon/Opus Medium`), **Executor** (`Opus/Neon Low` or `Helium Medium`), and independent **Verifier** (`Neon/Opus Medium`) with self-contained briefs and a 2-loop escalation cap.
+
 ## [0.1.0] - 2026-12-20
 
 ### Added

@@ -31,7 +31,7 @@
   <!-- Title & Plain English subtitle -->
   <text x="112" y="79" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'IBM Plex Sans', 'Inter', sans-serif" font-size="34" font-weight="700" fill="#f8fafc" letter-spacing="-0.02em">plug-in</text>
   <rect x="242" y="55" width="56" height="24" rx="12" fill="#2b1e12" stroke="#FF821A"/>
-  <text x="270" y="71" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#FFC46B">v0.1.0</text>
+  <text x="270" y="71" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#FFC46B">v0.2.0</text>
 
   <text x="44" y="124" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'IBM Plex Sans', 'Inter', sans-serif" font-size="17" fill="#cbd5e1">Portable software engineering taste, workflows, and living docs for AI coding agents.</text>
 
@@ -47,7 +47,7 @@
     <text x="306" y="164" text-anchor="middle" fill="#e2e8f0">T3 Code</text>
 
     <rect x="362" y="146" width="128" height="28" rx="6" fill="#161d26" stroke="#263445"/>
-    <text x="426" y="164" text-anchor="middle" fill="#FFC46B">21 Tested Skills</text>
+    <text x="426" y="164" text-anchor="middle" fill="#FFC46B">22 Tested Skills</text>
 
     <rect x="500" y="146" width="140" height="28" rx="6" fill="#161d26" stroke="#263445"/>
     <text x="570" y="164" text-anchor="middle" fill="#4ade80">Two-Layer Evals</text>

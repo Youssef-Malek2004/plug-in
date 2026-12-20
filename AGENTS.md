@@ -21,6 +21,7 @@ Keep this file concise (~100 lines max). Deep knowledge belongs in `docs/` and `
 | `doc-garden` ([skills/doc-garden/SKILL.md](skills/doc-garden/SKILL.md)) | Auditing `docs/` for broken links, orphan pages, missing frontmatter, or drift against the codebase. |
 | `grill-me` ([skills/grill-me/SKILL.md](skills/grill-me/SKILL.md)) | Focused pre-build interrogation to lock invariants, edge cases, failure modes, and scope before coding. |
 | `work-plane` ([skills/work-plane/SKILL.md](skills/work-plane/SKILL.md)) | Breaking features into dependency-aware tasks (Plane/Beads/Task Master) and delegating to isolated worktree threads. |
+| `agent-routing` ([skills/agent-routing/SKILL.md](skills/agent-routing/SKILL.md)) | 3-role model routing (Decider → Executor → Verifier: Neon/Opus Medium for thinking & verifying; Opus/Neon Low or Helium Medium for execution). |
 | `architecture-craft` ([skills/architecture-craft/SKILL.md](skills/architecture-craft/SKILL.md)) | Deep Modules, Parse Don't Validate, Functional Core / Imperative Shell, and pre-PR `deslop` cleanup. |
 | `ui-craft` ([skills/ui-craft/SKILL.md](skills/ui-craft/SKILL.md)) | Surface-aware React/Tailwind/Radix UIs (`DESIGN.md`, AWS Cloudscape portals, prototyping, browser verification). |
 | `ui-audit` ([skills/ui-audit/SKILL.md](skills/ui-audit/SKILL.md)) | Auditing UI code for AI slop, banned nav strips, dropdowns, token drift, motion, and WCAG/Radix a11y. |

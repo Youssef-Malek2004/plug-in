@@ -29,11 +29,11 @@ npx skills add Youssef-Malek2004/plug-in -g
 - **Claude Code:** `/plugin marketplace add Youssef-Malek2004/plug-in` then `/plugin install plug-in`
 - **Cursor:** Load via `.cursor-plugin/marketplace.json` or `npx skills` into `~/.cursor/skills`
 
-## Skills Included (21)
+## Skills Included (22)
 
 | Area | Skills | What They Enforce |
 | :--- | :--- | :--- |
-| **Plan & Research** | `grill-me`, `work-plane`, `frontier-research` | Pre-build interrogation, Plane/Beads/Task Master DAG + isolated worktrees, SOTA baselines & `autoresearch` ablation loops. |
+| **Plan & Orchestrate** | `grill-me`, `work-plane`, `agent-routing`, `frontier-research` | Pre-build interrogation, Plane/Beads/Task Master DAG + isolated worktrees, Decider→Executor→Verifier model tier routing, SOTA baselines & `autoresearch` ablation loops. |
 | **Architecture & UI** | `architecture-craft`, `ui-craft`, `ui-audit`, `break-ui` | Deep Modules, Parse Don't Validate, Functional Core / Imperative Shell, `deslop`, Surface-aware `DESIGN.md` (AWS Cloudscape portals to landings), 7-axis UI stress-testing. |
 | **Testing & Proofs** | `testing-craft`, `mutation-test`, `formal-verify`, `verifier` | Classical-school behavioral tests (JS/TS, Python Data/ML, Go) + `lint-tests.mjs`, diff-scoped mutation testing (Stryker, mutmut, gremlins), Lean 4 / Quint / Z3 / `fast-check` proofs. |
 | **Production & Ops** | `observability-perf`, `security-craft`, `schema-api-craft`, `debug-craft`, `release-craft` | OTel/Prometheus/Elasticsearch, `k6` 2× capacity, N+1 & `pgvector` HNSW, Trivy/Grype/OSV-Scanner/Semgrep/Gitleaks CVEs, Expand-and-Contract migrations (Squawk/oasdiff), reproduce-first debugging, signed canary rollouts. |
@@ -49,7 +49,7 @@ Run these locally (also enforced in [`.github/workflows/verify.yml`](.github/wor
 # 1. Verify docs frontmatter, relative links, orphans, and git drift
 node skills/doc-garden/scripts/lint-docs.mjs --strict
 
-# 2. Verify all 21 skills (frontmatter, fluff budgets, manifest version sync, 100% eval coverage)
+# 2. Verify all 22 skills (frontmatter, fluff budgets, manifest version sync, 100% eval coverage)
 node skills/skill-eval/scripts/eval-skills.mjs --strict
 
 # 3. Grade a skill output (Layer 1 machine checks + Layer 2 unbiased judge rubric)

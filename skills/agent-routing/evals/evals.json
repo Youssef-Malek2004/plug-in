@@ -1,0 +1,20 @@
+{
+  "skill": "agent-routing",
+  "version": "0.2.0",
+  "cases": [
+    {
+      "id": "route-triad-feature-delivery",
+      "prompt": "Plan the multi-agent execution and model routing for building a new multi-tenant rate-limiter service from spec to verified PR.",
+      "deterministic_checks": [
+        { "id": "separates-three-roles", "type": "regex_match", "target": "*.md,*.json,*.txt", "pattern": "(Decider|Thinker)[\\s\\S]*Executor[\\s\\S]*Verifier", "flags": "is" },
+        { "id": "assigns-higher-tier-to-think-and-verify", "type": "regex_match", "target": "*.md,*.json,*.txt", "pattern": "(Neon|Opus).*Medium" },
+        { "id": "assigns-fast-tier-to-execute", "type": "regex_match", "target": "*.md,*.json,*.txt", "pattern": "(Opus|Neon).*Low|Helium.*Medium" },
+        { "id": "includes-escalation-cap", "type": "regex_match", "target": "*.md,*.json,*.txt", "pattern": "escalat|max\\s*2|loop\\s*cap|ambiguit" }
+      ],
+      "rubric": [
+        "Gives the Executor a tight, self-contained brief (files owned, invariants, verify commands) so fast/low-effort models succeed without guessing.",
+        "Keeps the Verifier independent (fresh context, ideally cross-model) and gates on deterministic checks before semantic review."
+      ]
+    }
+  ]
+}
