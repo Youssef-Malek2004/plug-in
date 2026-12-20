@@ -1,0 +1,18 @@
+{
+  "skill": "skill-eval",
+  "version": "0.2.0",
+  "cases": [
+    {
+      "id": "trim-bloated-skill",
+      "prompt": "This SKILL.md has grown to 260 lines and agents keep ignoring its rules. Audit and trim it.",
+      "deterministic_checks": [
+        { "id": "skill-eval-strict-passes", "type": "command_exit_zero", "command": "node skills/skill-eval/scripts/eval-skills.mjs --strict" },
+        { "id": "evals-json-present", "type": "file_exists", "paths": ["evals/evals.json", "skills/skill-eval/evals/evals.json"] }
+      ],
+      "rubric": [
+        "Moves deep detail/templates into references/ and deletes fluff rather than arbitrarily dropping concrete guardrails.",
+        "Preserves or improves A/B eval pass rate after trimming."
+      ]
+    }
+  ]
+}

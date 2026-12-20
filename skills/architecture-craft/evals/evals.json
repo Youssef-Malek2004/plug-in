@@ -1,0 +1,19 @@
+{
+  "skill": "architecture-craft",
+  "version": "0.2.0",
+  "cases": [
+    {
+      "id": "refactor-shallow-sprawl-and-deslop",
+      "prompt": "Design and refactor an order fulfillment module that currently mixes raw JSON checks, DB calls, and 6 thin wrapper classes.",
+      "deterministic_checks": [
+        { "id": "deep-modules-and-core-shell", "type": "regex_match", "target": "*.md,*.ts,*.py,*.go", "pattern": "Functional Core|Imperative Shell|Deep Module|pure" },
+        { "id": "parse-at-boundary", "type": "regex_match", "target": "*.md,*.ts,*.py,*.go", "pattern": "Parse|boundary|discriminated|unrepresentable|zod|pydantic" },
+        { "id": "no-any-cast-slop", "type": "regex_forbid", "target": "*.ts,*.tsx,*.md", "pattern": "\\w\\s+as\\s+any\\b" }
+      ],
+      "rubric": [
+        "Collapses shallow pass-through wrappers into a cohesive deep module with a narrow public API.",
+        "Separates pure domain transitions from I/O shell and strips defensive boilerplate on trusted internal paths."
+      ]
+    }
+  ]
+}

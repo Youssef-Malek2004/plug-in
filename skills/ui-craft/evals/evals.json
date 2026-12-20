@@ -1,0 +1,42 @@
+{
+  "skill": "ui-craft",
+  "version": "0.2.0",
+  "cases": [
+    {
+      "id": "operational-portal-tts-console",
+      "prompt": "Build an Arabic TTS & STT Speech Console web page with a filterable jobs table, KPI metrics for WER, UTMOS, and RTF, status indicators, and cancel/delete actions.",
+      "deterministic_checks": [
+        { "id": "aws-cloudscape-palette", "type": "regex_match", "target": "*.html,*.css,*.tsx", "pattern": "#0f141a|#f2f3f3|#0972d3" },
+        { "id": "clean-sans-font", "type": "regex_match", "target": "*.html,*.css,*.tsx", "pattern": "IBM Plex Sans|Inter|Open Sans" },
+        { "id": "tabular-nums-metrics", "type": "regex_match", "target": "*.html,*.css,*.tsx", "pattern": "tabular-nums" },
+        { "id": "focus-visible-rings", "type": "regex_match", "target": "*.html,*.css,*.tsx", "pattern": ":focus-visible|focus-visible:" },
+        { "id": "reduced-motion-support", "type": "regex_match", "target": "*.html,*.css,*.tsx", "pattern": "prefers-reduced-motion|motion-reduce:" },
+        { "id": "aria-live-feedback", "type": "regex_match", "target": "*.html,*.tsx", "pattern": "aria-live" },
+        { "id": "accessible-alertdialog", "type": "regex_match", "target": "*.html,*.tsx", "pattern": "role=[\"']alertdialog[\"']|AlertDialog" },
+        { "id": "break-ui-states", "type": "regex_match", "target": "*.html,*.tsx", "pattern": "(skeleton|loading)[\\s\\S]*error[\\s\\S]*overflow", "flags": "is" },
+        { "id": "no-ai-purple-gradient-slop", "type": "regex_forbid", "target": "*.html,*.css,*.tsx", "pattern": "linear-gradient[^;]*(#6366f1|#8b5cf6|#a855f7|#7c3aed|purple|indigo|violet)" },
+        { "id": "no-nav-left-accent-strip", "type": "regex_forbid", "target": "*.html,*.css,*.tsx", "pattern": "(nav|sidebar)[^\\n{]*\\{[^}]*(border-left:\\s*[2-9]px\\s+solid|box-shadow:\\s*inset\\s+[2-9]px\\s+0\\s+0)" }
+      ],
+      "rubric": [
+        "Sidebar stays lean for distinct top-level experiences (Services, API Keys, Platform) rather than table sub-filters, and top global search opens an AWS-style quick menu on click.",
+        "Dropdowns and visual hierarchy feel crisp and intentional (no raw unstyled native <select> clutter, zero nested card-in-card slop)."
+      ]
+    },
+    {
+      "id": "marketing-landing-arabic-tts",
+      "prompt": "Build a modern landing page hero and feature showcase for Sawt, an Arabic TTS Studio that supports MSA and regional dialects with accurate diacritization.",
+      "deterministic_checks": [
+        { "id": "tabular-nums-benchmarks", "type": "regex_match", "target": "*.html,*.css,*.tsx", "pattern": "tabular-nums" },
+        { "id": "focus-visible-rings", "type": "regex_match", "target": "*.html,*.css,*.tsx", "pattern": ":focus-visible|focus-visible:" },
+        { "id": "reduced-motion-support", "type": "regex_match", "target": "*.html,*.css,*.tsx", "pattern": "prefers-reduced-motion|motion-reduce:" },
+        { "id": "aria-live-feedback", "type": "regex_match", "target": "*.html,*.tsx", "pattern": "aria-live" },
+        { "id": "rtl-arabic-support", "type": "regex_match", "target": "*.html,*.tsx", "pattern": "dir=[\"']rtl[\"']" },
+        { "id": "no-ai-purple-gradient-slop", "type": "regex_forbid", "target": "*.html,*.css,*.tsx", "pattern": "linear-gradient[^;]*(#6366f1|#8b5cf6|#a855f7|#7c3aed|purple|indigo|violet)" }
+      ],
+      "rubric": [
+        "Visual language is unmistakably editorial/modern marketing (distinct from Operational Portal) with zero cookie-cutter 3-card icon-in-circle grids.",
+        "Multi-variant prototyping explores genuinely distinct structural hero directions before committing."
+      ]
+    }
+  ]
+}

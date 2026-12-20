@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 210" width="960" height="210" role="img" aria-label="plug-in — Portable Software Engineering Taste for AI Coding Agents">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Yellowtail&amp;display=swap');
+    </style>
+    <linearGradient id="piOrangeBanner" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFC46B"/>
+      <stop offset="100%" stop-color="#FF821A"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="210" rx="12" fill="#0f141a"/>
+  <rect x="0.5" y="0.5" width="959" height="209" rx="11.5" fill="none" stroke="#24303f"/>
+
+  <!-- Subtle engineering grid accent on right -->
+  <g stroke="#1b2634" stroke-width="1">
+    <line x1="680" y1="0" x2="680" y2="210"/>
+    <line x1="740" y1="0" x2="740" y2="210"/>
+    <line x1="800" y1="0" x2="800" y2="210"/>
+    <line x1="860" y1="0" x2="860" y2="210"/>
+    <line x1="920" y1="0" x2="920" y2="210"/>
+    <line x1="640" y1="52" x2="960" y2="52"/>
+    <line x1="640" y1="105" x2="960" y2="105"/>
+    <line x1="640" y1="158" x2="960" y2="158"/>
+  </g>
+
+  <!-- Matching Pi Yellowtail Bold emblem -->
+  <rect x="44" y="42" width="52" height="52" rx="12" fill="url(#piOrangeBanner)"/>
+  <rect x="44.75" y="42.75" width="50.5" height="50.5" rx="11.25" fill="none" stroke="rgba(255,255,255,0.34)" stroke-width="1"/>
+  <text x="67.5" y="79" text-anchor="middle" font-family="'Yellowtail', 'Brush Script MT', cursive" font-size="32" fill="#0B0C0E" stroke="#0B0C0E" stroke-width="1.1" stroke-linejoin="round" paint-order="stroke fill">Pi</text>
+
+  <!-- Title & Plain English subtitle -->
+  <text x="112" y="79" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'IBM Plex Sans', 'Inter', sans-serif" font-size="34" font-weight="700" fill="#f8fafc" letter-spacing="-0.02em">plug-in</text>
+  <rect x="242" y="55" width="56" height="24" rx="12" fill="#2b1e12" stroke="#FF821A"/>
+  <text x="270" y="71" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#FFC46B">v0.1.0</text>
+
+  <text x="44" y="124" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'IBM Plex Sans', 'Inter', sans-serif" font-size="17" fill="#cbd5e1">Portable software engineering taste, workflows, and living docs for AI coding agents.</text>
+
+  <!-- Clean capability chips -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8">
+    <rect x="44" y="146" width="112" height="28" rx="6" fill="#161d26" stroke="#263445"/>
+    <text x="100" y="164" text-anchor="middle" fill="#e2e8f0">Claude Code</text>
+
+    <rect x="166" y="146" width="84" height="28" rx="6" fill="#161d26" stroke="#263445"/>
+    <text x="208" y="164" text-anchor="middle" fill="#e2e8f0">Cursor</text>
+
+    <rect x="260" y="146" width="92" height="28" rx="6" fill="#161d26" stroke="#263445"/>
+    <text x="306" y="164" text-anchor="middle" fill="#e2e8f0">T3 Code</text>
+
+    <rect x="362" y="146" width="128" height="28" rx="6" fill="#161d26" stroke="#263445"/>
+    <text x="426" y="164" text-anchor="middle" fill="#FFC46B">21 Tested Skills</text>
+
+    <rect x="500" y="146" width="140" height="28" rx="6" fill="#161d26" stroke="#263445"/>
+    <text x="570" y="164" text-anchor="middle" fill="#4ade80">Two-Layer Evals</text>
+  </g>
+
+  <!-- Right-side compact status card -->
+  <rect x="706" y="40" width="212" height="130" rx="8" fill="#141b24" stroke="#263445"/>
+  <text x="724" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#64748b">GATES (STRICT)</text>
+  <text x="724" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#4ade80">PASS  lint-docs.mjs</text>
+  <text x="724" y="116" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#4ade80">PASS  eval-skills.mjs</text>
+  <text x="724" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#FFC46B">100%  evals/evals.json</text>
+</svg>

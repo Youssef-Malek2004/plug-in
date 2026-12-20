@@ -1,0 +1,19 @@
+{
+  "skill": "ui-audit",
+  "version": "0.2.0",
+  "cases": [
+    {
+      "id": "audit-console-slop-and-a11y",
+      "prompt": "Audit this React dashboard component for visual craft, design system compliance, and accessibility issues.",
+      "deterministic_checks": [
+        { "id": "file-line-format", "type": "regex_match", "target": "*.md,*.txt", "pattern": "\\[(Blocking|Craft|Polish)\\][^\\n]*:\\d+" },
+        { "id": "severity-grouping", "type": "regex_match", "target": "*.md,*.txt", "pattern": "\\[Blocking\\]" },
+        { "id": "checks-keyboard-or-aria", "type": "regex_match", "target": "*.md,*.txt", "pattern": "focus-visible|aria-label|keyboard|inert|role=" }
+      ],
+      "rubric": [
+        "Reports concrete, actionable fixes rather than vague design commentary.",
+        "Catches banned patterns (left-edge nav accent strips, raw native <select>, nested cards, token drift) when present."
+      ]
+    }
+  ]
+}

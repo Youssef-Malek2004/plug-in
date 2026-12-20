@@ -1,0 +1,19 @@
+{
+  "skill": "work-plane",
+  "version": "0.2.0",
+  "cases": [
+    {
+      "id": "feature-breakdown-and-worktree-delegation",
+      "prompt": "Break down a multi-tenant webhook delivery system into tasks for our open-source Plane/Beads board and plan parallel worker thread delegation.",
+      "deterministic_checks": [
+        { "id": "explicit-task-dependencies", "type": "regex_match", "target": "*.md,*.json,*.txt", "pattern": "depends_on|blocked_by|DAG|unblocked" },
+        { "id": "disjoint-worktree-isolation", "type": "regex_match", "target": "*.md,*.json,*.txt", "pattern": "worktree|disjoint|files_owned|isolated" },
+        { "id": "acceptance-and-verify-gates", "type": "regex_match", "target": "*.md,*.json,*.txt", "pattern": "acceptance_criteria|verify|agentic-review" }
+      ],
+      "rubric": [
+        "Separates Main Thread orchestration from isolated worker execution with self-contained briefs.",
+        "Avoids overloading worker threads with bloated PM MCP schemas and prevents file-overlap merge conflicts."
+      ]
+    }
+  ]
+}

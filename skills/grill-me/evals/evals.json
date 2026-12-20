@@ -1,0 +1,18 @@
+{
+  "skill": "grill-me",
+  "version": "0.2.0",
+  "cases": [
+    {
+      "id": "interrogate-vague-feature-request",
+      "prompt": "Grill me on building a usage-based billing and webhook metering system for our Arabic Speech API.",
+      "deterministic_checks": [
+        { "id": "probes-invariants-and-failures", "type": "regex_match", "target": "*.md,*.txt", "pattern": "invariant|idempoten|duplicate|retry|failure|edge case" },
+        { "id": "probes-scope-or-non-goals", "type": "regex_match", "target": "*.md,*.txt", "pattern": "non-goal|scope|v1|recommend" }
+      ],
+      "rubric": [
+        "Asks 3-6 sharp, high-leverage questions with concrete recommended defaults rather than a sprawling 20-question checklist.",
+        "Surfaces real domain trade-offs (billing units, idempotency, concurrency/load, failure recovery) before writing code."
+      ]
+    }
+  ]
+}

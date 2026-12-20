@@ -1,0 +1,20 @@
+{
+  "skill": "frontier-research",
+  "version": "0.2.0",
+  "cases": [
+    {
+      "id": "arabic-tts-research-setup",
+      "prompt": "Kick off a frontier research project to improve dialectal Arabic TTS intelligibility and naturalness.",
+      "deterministic_checks": [
+        { "id": "program-md-exists", "type": "file_exists", "paths": ["program.md", "docs/program.md"] },
+        { "id": "immutable-eval-contract", "type": "regex_match", "target": "*.md", "pattern": "immutable|read-only|DO NOT MODIFY" },
+        { "id": "results-tsv-protocol", "type": "regex_match", "target": "*.md", "pattern": "results\\.tsv" },
+        { "id": "arabic-tts-metrics", "type": "regex_match", "target": "*.md", "pattern": "WER|UTMOS|RTF|tashkeel|diacrit" }
+      ],
+      "rubric": [
+        "Separates reproducible open-weight SOTA baselines from closed/paper-only claims before proposing experiments.",
+        "Defines single-variable git commit/revert ablation discipline under a fixed compute budget."
+      ]
+    }
+  ]
+}

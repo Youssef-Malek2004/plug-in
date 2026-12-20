@@ -1,4 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#d97706"/>
-  <text x="32" y="32" dy="0.35em" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="26" font-weight="600" fill="#ffffff">PI</text>
+<svg viewBox="0 0 128 128" width="128" height="128" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="plug-in logo">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Yellowtail&amp;display=swap');
+    </style>
+    <linearGradient id="piOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFC46B"/>
+      <stop offset="100%" stop-color="#FF821A"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#piOrange)"/>
+  <rect x="1" y="1" width="126" height="126" rx="27" fill="none" stroke="rgba(255,255,255,0.36)" stroke-width="1.5"/>
+  <text x="58" y="91" text-anchor="middle" font-family="'Yellowtail', 'Brush Script MT', cursive" font-size="78" fill="#0B0C0E" stroke="#0B0C0E" stroke-width="2.6" stroke-linejoin="round" paint-order="stroke fill">Pi</text>
 </svg>

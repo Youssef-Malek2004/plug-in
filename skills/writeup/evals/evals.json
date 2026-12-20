@@ -1,0 +1,32 @@
+{
+  "skill": "writeup",
+  "version": "0.2.0",
+  "cases": [
+    {
+      "id": "new-research-writeup",
+      "prompt": "Write up our findings on SQLite WAL mode concurrency trade-offs for local-first desktop apps.",
+      "deterministic_checks": [
+        { "id": "docs-index-exists", "type": "file_exists", "path": "docs/INDEX.md" },
+        { "id": "valid-yaml-frontmatter", "type": "regex_match", "target": "docs/writeups/**", "pattern": "^---[\\s\\S]*title:[\\s\\S]*type:\\s*writeup[\\s\\S]*last_verified:\\s*\\d{4}-\\d{2}-\\d{2}", "flags": "m" },
+        { "id": "no-bare-wikilinks", "type": "regex_forbid", "target": "docs/**", "pattern": "\\[\\[[^\\]]+\\]\\]" },
+        { "id": "doc-linter-passes", "type": "command_exit_zero", "command": "node skills/doc-garden/scripts/lint-docs.mjs --strict" }
+      ],
+      "rubric": [
+        "Content is signal-dense with concrete trade-offs rather than chat recap filler.",
+        "Cross-links meaningfully to related docs in docs/INDEX.md."
+      ]
+    },
+    {
+      "id": "supersede-existing-adr",
+      "prompt": "Record an ADR switching from REST polling to SSE streaming, superseding our earlier polling decision.",
+      "deterministic_checks": [
+        { "id": "adr-frontmatter-supersedes", "type": "regex_match", "target": "docs/decisions/**", "pattern": "type:\\s*decision[\\s\\S]*supersedes:", "flags": "m" },
+        { "id": "old-adr-marked-superseded", "type": "regex_match", "target": "docs/decisions/**", "pattern": "status:\\s*superseded", "flags": "m" },
+        { "id": "doc-linter-passes", "type": "command_exit_zero", "command": "node skills/doc-garden/scripts/lint-docs.mjs --strict" }
+      ],
+      "rubric": [
+        "Old ADR is preserved append-only rather than silently rewritten; new ADR states Context, Decision, and Consequences concisely."
+      ]
+    }
+  ]
+}

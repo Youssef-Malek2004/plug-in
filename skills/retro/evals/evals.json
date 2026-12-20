@@ -1,0 +1,19 @@
+{
+  "skill": "retro",
+  "version": "0.2.0",
+  "cases": [
+    {
+      "id": "fold-user-taste-correction",
+      "prompt": "The user corrected the agent: never put a colored left border strip on active sidebar items, and always use custom Radix dropdowns. Fold this into plug-in.",
+      "deterministic_checks": [
+        { "id": "doc-linter-strict-passes", "type": "command_exit_zero", "command": "node skills/doc-garden/scripts/lint-docs.mjs --strict" },
+        { "id": "skill-eval-strict-passes", "type": "command_exit_zero", "command": "node skills/skill-eval/scripts/eval-skills.mjs --strict" },
+        { "id": "eval-case-updated", "type": "regex_match", "target": "skills/ui-craft/evals/evals.json", "pattern": "left.*accent|border-left" }
+      ],
+      "rubric": [
+        "Encodes the correction as a concrete, enforceable rule (and machine check where possible) rather than vague prose.",
+        "Keeps linked docs/writeups in sync without bloating SKILL.md over budget."
+      ]
+    }
+  ]
+}

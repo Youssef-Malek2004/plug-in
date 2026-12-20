@@ -1,0 +1,19 @@
+{
+  "skill": "security-craft",
+  "version": "0.2.0",
+  "cases": [
+    {
+      "id": "threat-model-and-cve-pipeline",
+      "prompt": "Threat-model our multi-tenant Speech API and design an open-source CI pipeline for package CVEs, Docker image CVEs, secrets, and alerting.",
+      "deterministic_checks": [
+        { "id": "image-and-package-cve-scanners", "type": "regex_match", "target": "*.md,*.yml,*.yaml,*.txt", "pattern": "trivy|grype|syft|osv-scanner|govulncheck|pip-audit" },
+        { "id": "sast-and-secret-scanning", "type": "regex_match", "target": "*.md,*.yml,*.yaml,*.txt", "pattern": "semgrep|gitleaks" },
+        { "id": "tenant-and-boundary-hardening", "type": "regex_match", "target": "*.md,*.txt", "pattern": "IDOR|RLS|SSRF|HMAC|prompt injection|KEV|SARIF" }
+      ],
+      "rubric": [
+        "Distinguishes reachable Critical/High & CISA KEV alerts from low-signal dev-only CVE noise.",
+        "Covers both application/multi-tenant boundaries and AI/agent untrusted-input boundaries."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "plug-in",
+  "version": "0.1.0",
+  "description": "Portable software engineering taste, workflows, and living documentation skills for AI coding agents.",
+  "plugins": [
+    {
+      "name": "plug-in",
+      "source": ".",
+      "description": "Personal software engineering taste, living documentation, UI craft, testing, and architecture skills.",
+      "skills": "./skills"
+    }
+  ]
+}

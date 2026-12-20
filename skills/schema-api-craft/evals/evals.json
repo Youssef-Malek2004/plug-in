@@ -1,0 +1,19 @@
+{
+  "skill": "schema-api-craft",
+  "version": "0.2.0",
+  "cases": [
+    {
+      "id": "zero-downtime-migration-and-api-contract",
+      "prompt": "Plan a zero-downtime Postgres migration splitting a user 'full_name' column into 'first_name' and 'last_name' while keeping our public API backwards-compatible.",
+      "deterministic_checks": [
+        { "id": "expand-and-contract-pattern", "type": "regex_match", "target": "*.md,*.sql,*.txt", "pattern": "Expand.*Contract|dual-write|backfill" },
+        { "id": "postgres-lock-safety", "type": "regex_match", "target": "*.md,*.sql,*.txt", "pattern": "lock_timeout|CONCURRENTLY|NOT VALID" },
+        { "id": "oss-schema-api-linters", "type": "regex_match", "target": "*.md,*.yml,*.txt", "pattern": "squawk|oasdiff|spectral|atlas|alembic|golang-migrate" }
+      ],
+      "rubric": [
+        "Separates schema expansion, idempotent batched backfill, read cutover, and contraction across safe deploys.",
+        "Keeps existing API responses additive/backwards-compatible and gates breaking changes in CI."
+      ]
+    }
+  ]
+}

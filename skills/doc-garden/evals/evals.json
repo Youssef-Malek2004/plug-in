@@ -1,0 +1,18 @@
+{
+  "skill": "doc-garden",
+  "version": "0.2.0",
+  "cases": [
+    {
+      "id": "catch-broken-link-and-orphan",
+      "prompt": "Audit docs/ for stale files, broken links, and orphan pages and fix any issues.",
+      "deterministic_checks": [
+        { "id": "doc-linter-strict-passes", "type": "command_exit_zero", "command": "node skills/doc-garden/scripts/lint-docs.mjs --strict" },
+        { "id": "no-bare-wikilinks", "type": "regex_forbid", "target": "docs/**", "pattern": "\\[\\[[^\\]]+\\]\\]" }
+      ],
+      "rubric": [
+        "Distinguishes docs that are still accurate (bumps last_verified) from docs that drifted against applies_to code.",
+        "Preserves valid historical ADRs by marking obsolete docs superseded or archived rather than deleting history."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "skill": "agentic-review",
+  "version": "0.2.0",
+  "cases": [
+    {
+      "id": "post-impl-review-with-webhook-tests",
+      "prompt": "Review this completed Stripe billing webhook and subscription upgrade implementation, comment on UX and effort-vs-reward, and propose the tests we should add.",
+      "deterministic_checks": [
+        { "id": "consolidated-severity-sections", "type": "regex_match", "target": "*.md,*.txt", "pattern": "Blocking[\\s\\S]*(UX|Effort|ROI)[\\s\\S]*(Proposed Test|Test Matrix)", "flags": "is" },
+        { "id": "covers-unit-integration-e2e", "type": "regex_match", "target": "*.md,*.txt", "pattern": "Unit[\\s\\S]*Integration[\\s\\S]*E2E", "flags": "is" },
+        { "id": "covers-webhook-resilience", "type": "regex_match", "target": "*.md,*.txt", "pattern": "idempoten|signature|HMAC|out-of-order|duplicate|retry" }
+      ],
+      "rubric": [
+        "Uses independent reviewer perspectives (behavior/nuance, UX/ROI, test proposer) rather than rubber-stamping the diff.",
+        "Proposes concrete, high-leverage tests (including external webhook replay/idempotency) without recommending mock-heavy fluff."
+      ]
+    }
+  ]
+}

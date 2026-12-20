@@ -1,0 +1,19 @@
+{
+  "skill": "mutation-test",
+  "version": "0.2.0",
+  "cases": [
+    {
+      "id": "diff-scoped-mutation-plan-and-triage",
+      "prompt": "Audit our newly modified pricing and Arabic text normalization modules using mutation testing and kill any real surviving mutants.",
+      "deterministic_checks": [
+        { "id": "uses-diff-scoped-tool", "type": "regex_match", "target": "*.md,*.txt,*.json,*.sh", "pattern": "stryker.*--incremental|mutmut.*--paths-to-mutate|gremlins.*--diff" },
+        { "id": "pragmatic-threshold-not-100", "type": "regex_match", "target": "*.md,*.txt,*.json", "pattern": "75|80|85|equivalent mutant" },
+        { "id": "honest-unverified-if-missing", "type": "regex_match", "target": "*.md,*.txt", "pattern": "UNVERIFIED|killed|survived|mutant" }
+      ],
+      "rubric": [
+        "Scopes mutation strictly to changed domain logic rather than mutating UI layout or full repo.",
+        "Triages survivors cleanly into real assertion gaps (adds behavioral test), dead code (deletes it), or equivalent mutants (ignores), without weakening assertions."
+      ]
+    }
+  ]
+}

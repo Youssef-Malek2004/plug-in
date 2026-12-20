@@ -1,0 +1,18 @@
+{
+  "skill": "formal-verify",
+  "version": "0.2.0",
+  "cases": [
+    {
+      "id": "verify-ledger-or-webhook-state-machine",
+      "prompt": "Formally specify and prove that our billing credit ledger and webhook retry state machine never double-charges or produces negative balances.",
+      "deterministic_checks": [
+        { "id": "uses-formal-or-smt-tool", "type": "regex_match", "target": "*.md,*.lean,*.qnt,*.dfy,*.smt2,*.ts,*.py", "pattern": "theorem|invariant|fast-check|z3|quint|dafny|lemma|check-sat" },
+        { "id": "forbids-proof-escape-hatches", "type": "regex_forbid", "target": "*.lean,*.dfy,*.qnt,*.smt2,*.md", "pattern": "^\\s*(sorry|admit|assume\\s+false)\\b", "flags": "m" }
+      ],
+      "rubric": [
+        "Matches proof tool to the problem (e.g., Lean 4 / Dafny / z3-solver for conservation invariants, Quint/TLA+ or fast-check modelRun for retry interleavings).",
+        "Reports UNVERIFIED honestly if the proof checker binary is not installed rather than claiming proof validity by inspection."
+      ]
+    }
+  ]
+}

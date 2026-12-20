@@ -1,0 +1,18 @@
+{
+  "skill": "debug-craft",
+  "version": "0.2.0",
+  "cases": [
+    {
+      "id": "isolate-intermittent-race-bug",
+      "prompt": "Users intermittently see stale subscription tiers right after upgrading. Debug and fix this systematically.",
+      "deterministic_checks": [
+        { "id": "reproduce-before-editing", "type": "regex_match", "target": "*.md,*.txt", "pattern": "reproduc|failing test|git bisect|trace_id|logs" },
+        { "id": "bans-shotgun-or-sleep-hacks", "type": "regex_match", "target": "*.md,*.txt", "pattern": "root cause|hypothesis|race|shotgun|sleep|docs/solutions" }
+      ],
+      "rubric": [
+        "Requires a minimal failing reproduction and single-hypothesis isolation before modifying production code.",
+        "Ends with a permanent regression test (verified under repeat/race checks) and a compounding docs/solutions/ note."
+      ]
+    }
+  ]
+}

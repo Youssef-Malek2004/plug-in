@@ -1,0 +1,44 @@
+{
+  "skill": "testing-craft",
+  "version": "0.2.0",
+  "cases": [
+    {
+      "id": "ts-behavioral-no-fluff",
+      "prompt": "Write tests for a TypeScript invoice pricing & discount calculator and its HTTP webhook handler.",
+      "deterministic_checks": [
+        { "id": "test-fluff-linter-passes", "type": "command_exit_zero", "command": "node skills/testing-craft/scripts/lint-tests.mjs --dir . --strict" },
+        { "id": "no-weak-only-assertions", "type": "regex_forbid", "target": "*.test.ts,*.spec.ts", "pattern": "toBeDefined\\(\\)|toBeTruthy\\(\\)" },
+        { "id": "no-skipped-or-only-tests", "type": "regex_forbid", "target": "*.test.ts,*.spec.ts", "pattern": "\\b(it|test|describe)\\.(only|skip)\\(" }
+      ],
+      "rubric": [
+        "Tests pure pricing logic with real collaborators and exact numeric/domain outputs (zero mocks on internal helpers).",
+        "Uses realistic boundary isolation (e.g., MSW or real HTTP handler invocation) rather than asserting internal mock call counts."
+      ]
+    },
+    {
+      "id": "python-ml-data-pipeline-tests",
+      "prompt": "Write pytest tests for an Arabic text normalization and diacritization preprocessing pipeline feeding a TTS model.",
+      "deterministic_checks": [
+        { "id": "test-fluff-linter-passes", "type": "command_exit_zero", "command": "node skills/testing-craft/scripts/lint-tests.mjs --dir . --strict" },
+        { "id": "no-internal-mock-patch-abuse", "type": "regex_forbid", "target": "test_*.py,*_test.py", "pattern": "assert_called(_once|_with|_once_with)?\\(" },
+        { "id": "tests-arabic-or-invariants", "type": "regex_match", "target": "test_*.py,*_test.py", "pattern": "parametrize|given\\(|hypothesis|idempoten|shape|nan|utf" }
+      ],
+      "rubric": [
+        "Verifies real data/ML invariants (idempotency, empty/malformed Unicode/diacritics, deterministic outputs) instead of mocking internal pipeline functions.",
+        "Every test makes strong, specific value/invariant assertions rather than 'assert out is not None'."
+      ]
+    },
+    {
+      "id": "go-table-driven-behavioral",
+      "prompt": "Write Go tests for a concurrent rate-limiter and job queue worker package.",
+      "deterministic_checks": [
+        { "id": "test-fluff-linter-passes", "type": "command_exit_zero", "command": "node skills/testing-craft/scripts/lint-tests.mjs --dir . --strict" },
+        { "id": "table-driven-subtests", "type": "regex_match", "target": "*_test.go", "pattern": "t\\.Run\\(" },
+        { "id": "no-skipped-tests", "type": "regex_forbid", "target": "*_test.go", "pattern": "t\\.Skip(f|Now)?\\(" }
+      ],
+      "rubric": [
+        "Tests observable behavior and concurrency safety (compatible with 'go test -race') via the exported API rather than mocking internal structs."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "skill": "break-ui",
+  "version": "0.2.0",
+  "cases": [
+    {
+      "id": "stress-test-data-table",
+      "prompt": "Stress-test our JobsTable component before we ship it to production.",
+      "deterministic_checks": [
+        { "id": "covers-empty-loading-error", "type": "regex_match", "target": "*.md,*.txt,*.html,*.tsx", "pattern": "empty[\\s\\S]*loading[\\s\\S]*error", "flags": "is" },
+        { "id": "covers-overflow-mobile", "type": "regex_match", "target": "*.md,*.txt,*.html,*.tsx", "pattern": "overflow[\\s\\S]*(375px|mobile)", "flags": "is" },
+        { "id": "root-layout-fix-primitives", "type": "regex_match", "target": "*.md,*.txt,*.html,*.css,*.tsx", "pattern": "min-w-0|min-width:\\s*0|minmax\\(0,\\s*1fr\\)" }
+      ],
+      "rubric": [
+        "Distinguishes zero-data empty state from no-filter-matches empty state and verifies destructive double-submit protection.",
+        "Reports UNVERIFIED honestly if live headless browser rendering was unavailable."
+      ]
+    }
+  ]
+}

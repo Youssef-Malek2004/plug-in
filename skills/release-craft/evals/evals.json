@@ -1,0 +1,18 @@
+{
+  "skill": "release-craft",
+  "version": "0.2.0",
+  "cases": [
+    {
+      "id": "progressive-rollout-and-container-ci",
+      "prompt": "Design a safe release pipeline and canary rollout plan for our Arabic Speech API backend service.",
+      "deterministic_checks": [
+        { "id": "oss-release-and-container-tools", "type": "regex_match", "target": "*.md,*.yml,*.yaml,*.txt", "pattern": "hadolint|cosign|syft|trivy|openfeature|unleash|flipt|argo" },
+        { "id": "canary-and-rollback-slo", "type": "regex_match", "target": "*.md,*.yml,*.yaml,*.txt", "pattern": "canary|blue-green|rollback|p99|5xx|digest" }
+      ],
+      "rubric": [
+        "Decouples deploy from feature release with OSS feature flags and gates canary promotion on Prometheus error/latency SLOs.",
+        "Ensures pinned-digest non-root containers, CVE/SBOM gates, and one-command backwards-compatible rollback."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-label="plug-in Engineering and Self-Evolution Loop">
+  <rect width="960" height="220" rx="10" fill="#f8fafc" stroke="#d5dbdb"/>
+
+  <text x="28" y="34" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'IBM Plex Sans', sans-serif" font-size="12" font-weight="700" fill="#475569" letter-spacing="0.06em">END-TO-END ENGINEERING &amp; SELF-EVOLUTION LOOP</text>
+
+  <!-- 5 clean lifecycle boxes -->
+  <g font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'IBM Plex Sans', sans-serif">
+    <!-- Step 1 -->
+    <rect x="28" y="54" width="164" height="92" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="42" y="76" font-size="11" font-weight="700" fill="#0972d3">1. PLAN &amp; SLICE</text>
+    <text x="42" y="98" font-size="12" fill="#0f172a">grill-me</text>
+    <text x="42" y="116" font-size="12" fill="#0f172a">work-plane</text>
+    <text x="42" y="134" font-size="12" fill="#0f172a">frontier-research</text>
+
+    <!-- Arrow 1 -->
+    <path d="M196 100 L212 100" stroke="#94a3b8" stroke-width="1.5"/>
+    <polygon points="212,96 220,100 212,104" fill="#94a3b8"/>
+
+    <!-- Step 2 -->
+    <rect x="220" y="54" width="164" height="92" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="234" y="76" font-size="11" font-weight="700" fill="#0972d3">2. BUILD &amp; CRAFT</text>
+    <text x="234" y="98" font-size="12" fill="#0f172a">architecture-craft</text>
+    <text x="234" y="116" font-size="12" fill="#0f172a">ui-craft / ui-audit</text>
+    <text x="234" y="134" font-size="12" fill="#0f172a">break-ui · schema-api</text>
+
+    <!-- Arrow 2 -->
+    <path d="M388 100 L404 100" stroke="#94a3b8" stroke-width="1.5"/>
+    <polygon points="404,96 412,100 404,104" fill="#94a3b8"/>
+
+    <!-- Step 3 -->
+    <rect x="412" y="54" width="164" height="92" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="426" y="76" font-size="11" font-weight="700" fill="#0972d3">3. VERIFY &amp; PROVE</text>
+    <text x="426" y="98" font-size="12" fill="#0f172a">testing-craft</text>
+    <text x="426" y="116" font-size="12" fill="#0f172a">mutation-test</text>
+    <text x="426" y="134" font-size="12" fill="#0f172a">formal-verify · verifier</text>
+
+    <!-- Arrow 3 -->
+    <path d="M580 100 L596 100" stroke="#94a3b8" stroke-width="1.5"/>
+    <polygon points="596,96 604,100 596,104" fill="#94a3b8"/>
+
+    <!-- Step 4 -->
+    <rect x="604" y="54" width="164" height="92" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="618" y="76" font-size="11" font-weight="700" fill="#0972d3">4. SHIP &amp; OPERATE</text>
+    <text x="618" y="98" font-size="12" fill="#0f172a">agentic-review</text>
+    <text x="618" y="116" font-size="12" fill="#0f172a">security-craft</text>
+    <text x="618" y="134" font-size="12" fill="#0f172a">observability · release</text>
+
+    <!-- Arrow 4 -->
+    <path d="M772 100 L788 100" stroke="#94a3b8" stroke-width="1.5"/>
+    <polygon points="788,96 796,100 788,104" fill="#94a3b8"/>
+
+    <!-- Step 5 -->
+    <rect x="796" y="54" width="136" height="92" rx="8" fill="#0f141a" stroke="#0f141a"/>
+    <text x="810" y="76" font-size="11" font-weight="700" fill="#7cc4fa">5. COMPOUND</text>
+    <text x="810" y="98" font-size="12" fill="#f8fafc">writeup · doc-garden</text>
+    <text x="810" y="116" font-size="12" fill="#f8fafc">debug-craft</text>
+    <text x="810" y="134" font-size="12" fill="#4ade80">retro · skill-eval</text>
+  </g>
+
+  <!-- Feedback return rail -->
+  <path d="M864 146 L864 184 L110 184 L110 152" fill="none" stroke="#0972d3" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <polygon points="106,154 110,146 114,154" fill="#0972d3"/>
+  <rect x="330" y="172" width="300" height="24" rx="12" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="480" y="188" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'IBM Plex Sans', sans-serif" font-size="11" font-weight="600" fill="#1d4ed8">Corrections become evals → trim fluff → strict CI passes</text>
+</svg>

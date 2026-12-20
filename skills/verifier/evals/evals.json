@@ -1,0 +1,19 @@
+{
+  "skill": "verifier",
+  "version": "0.2.0",
+  "cases": [
+    {
+      "id": "design-pipeline-verifier",
+      "prompt": "Design a verification harness for an agent that generates database migrations and API handlers.",
+      "deterministic_checks": [
+        { "id": "deterministic-layer-first", "type": "regex_match", "target": "*.md,*.txt", "pattern": "deterministic|static|typecheck|lint" },
+        { "id": "read-only-test-gate", "type": "regex_match", "target": "*.md,*.txt", "pattern": "read-only|never.*weaken|immutable" },
+        { "id": "binary-judge-with-unknown", "type": "regex_match", "target": "*.md,*.txt", "pattern": "UNKNOWN|UNVERIFIED" }
+      ],
+      "rubric": [
+        "Requires an independent grader context rather than self-grading by the authoring agent.",
+        "Maps concrete failure modes to the cheapest deterministic check before introducing any LLM-as-judge."
+      ]
+    }
+  ]
+}

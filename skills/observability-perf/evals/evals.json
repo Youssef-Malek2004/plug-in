@@ -1,0 +1,20 @@
+{
+  "skill": "observability-perf",
+  "version": "0.2.0",
+  "cases": [
+    {
+      "id": "predictive-load-and-db-optimization-plan",
+      "prompt": "Audit our API and PostgreSQL + pgvector search service for N+1 queries, monitoring blind spots, and what breaks if traffic doubles.",
+      "deterministic_checks": [
+        { "id": "tail-latency-metrics", "type": "regex_match", "target": "*.md,*.txt,*.js,*.ts", "pattern": "p95|p99|histogram|RED|USE" },
+        { "id": "k6-arrival-rate-load-test", "type": "regex_match", "target": "*.md,*.txt,*.js,*.ts", "pattern": "ramping-arrival-rate|saturation|2x|Little" },
+        { "id": "n-plus-one-remediation", "type": "regex_match", "target": "*.md,*.txt,*.sql,*.ts", "pattern": "N\\+1|DataLoader|JOIN FETCH|json_agg|EXPLAIN" },
+        { "id": "pgvector-hnsw-tuning", "type": "regex_match", "target": "*.md,*.txt,*.sql", "pattern": "ef_search|halfvec|iterative_scan|HNSW" }
+      ],
+      "rubric": [
+        "Separates Prometheus low-cardinality metrics from Elasticsearch/ClickHouse structured logs correlated via OpenTelemetry trace_id.",
+        "Models 2x traffic saturation bottlenecks concretely rather than giving generic 'add caching' advice."
+      ]
+    }
+  ]
+}
