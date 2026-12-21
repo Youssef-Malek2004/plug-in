@@ -13,6 +13,18 @@
         "Requires a minimal failing reproduction and single-hypothesis isolation before modifying production code.",
         "Ends with a permanent regression test (verified under repeat/race checks) and a compounding docs/solutions/ note."
       ]
+    },
+    {
+      "id": "bisect-pipeline-boundary-before-patching",
+      "prompt": "Callers hear voice distortion and stuttering on mobile phones, though it worked earlier on desktop. Isolate and fix the issue.",
+      "deterministic_checks": [
+        { "id": "bisects-boundary-first", "type": "regex_match", "target": "*.md,*.txt", "pattern": "midpoint|boundary|bisect|raw|server.*client|isolate.*before" },
+        { "id": "adds-invariant-test", "type": "regex_match", "target": "*.md,*.txt", "pattern": "invariant|prebuffer|chunk|regression test|docs/solutions" }
+      ],
+      "rubric": [
+        "Inspects or compares the artifact at the pipeline midpoint (e.g., server output vs client playback) before editing upstream components.",
+        "Encodes the broken streaming/timing invariant as a deterministic unit test and records the gotcha in docs/solutions/."
+      ]
     }
   ]
 }

@@ -10,7 +10,8 @@ Never guess-and-patch symptoms. Every non-trivial bug must be **reproduced, isol
 ## 1. Reproduce First (Zero Editing Before Proof)
 
 1. **Gather real evidence first:** Read the exact stack trace, failing test output, OpenTelemetry `trace_id`, Prometheus latency/error spike, or Elasticsearch/ClickHouse structured logs before forming a theory.
-2. **Write a minimal failing reproduction test** (or deterministic repro script) that fails *for the exact bug* and passes once fixed. If the bug is a regression in git history, run **`git bisect`** to pinpoint the exact introducing commit.
+2. **Bisect multi-stage boundaries before patching:** When a bug spans a pipeline (e.g., `Model → Server → Transport → Client`), inspect or test the raw artifact at the midpoint first (such as listening to the server WAV before blaming the model, or serving a raw A/B test clip) so you never patch the wrong layer.
+3. **Write a minimal failing reproduction test** (or deterministic repro script) that fails *for the exact bug* and passes once fixed. If the bug is a regression in git history, run **`git bisect`** to pinpoint the exact introducing commit.
 
 ## 2. Isolate & Fix (No Shotgun Patching)
 

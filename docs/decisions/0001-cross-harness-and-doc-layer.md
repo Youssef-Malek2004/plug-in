@@ -3,7 +3,7 @@ title: "0001: Cross-Harness Plugin Layout & Living Documentation Layer"
 type: decision
 status: active
 created: 2026-12-20
-last_verified: 2026-12-20
+last_verified: 2026-12-21
 applies_to:
   - AGENTS.md
   - .claude-plugin/plugin.json

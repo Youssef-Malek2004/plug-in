@@ -3,7 +3,7 @@ title: "Cross-Harness Architecture (Claude Code, Cursor, T3 Code)"
 type: writeup
 status: active
 created: 2026-12-20
-last_verified: 2026-12-20
+last_verified: 2026-12-21
 stale_after: 2027-06-20
 applies_to:
   - .claude-plugin/plugin.json
