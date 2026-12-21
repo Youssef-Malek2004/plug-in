@@ -3,7 +3,7 @@ title: "Agent Routing Framework (Decider → Executor → Verifier)"
 type: writeup
 status: active
 created: 2026-12-20
-last_verified: 2026-12-20
+last_verified: 2026-12-21
 stale_after: 2027-06-20
 applies_to:
   - skills/agent-routing/

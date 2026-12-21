@@ -14,6 +14,18 @@
         "Uses independent reviewer perspectives (behavior/nuance, UX/ROI, test proposer) rather than rubber-stamping the diff.",
         "Proposes concrete, high-leverage tests (including external webhook replay/idempotency) without recommending mock-heavy fluff."
       ]
+    },
+    {
+      "id": "concurrency-and-streaming-abort-review",
+      "prompt": "Review this multi-threaded audio/SSE streaming and barge-in cancellation diff across 6 files before we merge.",
+      "deterministic_checks": [
+        { "id": "audits-cross-thread-and-abort-paths", "type": "regex_match", "target": "*.md,*.txt", "pattern": "cross-thread|race|partial\\s*(JSON|stream)|abort|cancel|interrupt", "flags": "i" },
+        { "id": "audits-post-interrupt-side-effects", "type": "regex_match", "target": "*.md,*.txt", "pattern": "side[- ]?effect|tool\\s*call|rollback|history|leak", "flags": "i" }
+      ],
+      "rubric": [
+        "Explicitly checks cross-thread stream/resource closure, partial stream/JSON decoding on abort, and cancelling side effects or tool calls after an interrupt.",
+        "Consolidates findings into Blocking, UX & Effort-vs-Reward, and Proposed Test Matrix without scattered comment spam."
+      ]
     }
   ]
 }

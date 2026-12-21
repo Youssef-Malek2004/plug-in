@@ -23,6 +23,7 @@ Match model reasoning depth to the **role**, not one expensive setting for every
 
 ## 3. Escalation & Budget Rules
 
+- **Mandatory triad trigger:** Any non-trivial change (`>2` files, concurrency/threading, streaming I/O, or a new module) **must** run **Plan-First** (interfaces, invariants, failure modes, concurrency model) → **Executor** → **deterministic gates** → **independent fresh-context Verifier** (`agentic-review`, ideally cross-model). Never self-review non-trivial code in the same thread.
 - **Max 2 fix loops:** If the Verifier rejects the Executor's output twice on the same issue, stop looping and escalate back to the **Decider** to revise the spec or take over.
 - **Ambiguity escalates immediately:** If the Executor hits an unspecified edge case or architectural conflict, it must stop and ask the **Decider** rather than guessing.
 - **Trivial tasks skip the triad:** Single-file typos or 5-line fixes run directly in one pass without spawning three agents.

@@ -11,6 +11,7 @@ Never rely on the implementing agent to self-review. After deterministic gates (
 
 1. **Behavior & Nuance Reviewer:**
    - Audits the diff for unintended behavior changes, subtle edge cases, concurrency/race conditions, auth/security flaws, N+1 queries, and spec drift.
+   - On streaming or multi-threaded diffs (`>2` files, audio/SSE/WebSocket streams, callbacks), explicitly checks **cross-thread stream/resource closure**, **partial-JSON/EOF decode on abort**, and **cancelling side effects/tool calls + rolling back state after an interrupt**.
    - Reports only high-signal `file:line` defects from the actual diff (no style nitpicks; never fabricate `file:line` paths if no real source files were provided—ask for the diff or tag hypotheticals `(illustrative)`).
 2. **UX & Effort-vs-Reward Reviewer:**
    - Evaluates user-facing friction, error/empty states, API ergonomics, and maintainability.

@@ -15,6 +15,19 @@
         "Gives the Executor a tight, self-contained brief (files owned, invariants, verify commands) so fast/low-effort models succeed without guessing.",
         "Keeps the Verifier independent (fresh context, ideally cross-model) and gates on deterministic checks before semantic review."
       ]
+    },
+    {
+      "id": "mandatory-triad-on-concurrent-streaming-feature",
+      "prompt": "We need to add real-time PCM audio streaming, background worker threads, and barge-in cancellation across 5 files. Should I just code it directly in one pass?",
+      "deterministic_checks": [
+        { "id": "requires-plan-first", "type": "regex_match", "target": "*.md,*.txt", "pattern": "plan\\s*first|concurrency|failure\\s*mode|invariants", "flags": "i" },
+        { "id": "forbids-single-thread-self-review", "type": "regex_match", "target": "*.md,*.txt", "pattern": "independent|fresh\\s*context|agentic-review|cross-model|never\\s*self-review", "flags": "i" },
+        { "id": "mentions-trigger-threshold", "type": "regex_match", "target": "*.md,*.txt", "pattern": ">\\s*2\\s*files|multi-file|concurren|streaming", "flags": "i" }
+      ],
+      "rubric": [
+        "Refuses to skip the triad for a >2-file concurrent/streaming feature and enforces Plan-First (interfaces, failure modes, threading model) before coding.",
+        "Mandates deterministic gates plus an independent fresh-context Verifier (never the implementing agent self-reviewing)."
+      ]
     }
   ]
 }
